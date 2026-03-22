@@ -1,0 +1,25 @@
+{
+  "name": "my-weather-dapp",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Decentralized weather oracle with Chainlink + The Graph + React",
+  "scripts": {
+    "clean": "hardhat clean",
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "node": "hardhat node",
+    "deploy:local": "hardhat run scripts/deploy.js --network localhost",
+    "deploy:sepolia": "hardhat run scripts/deploy.js --network sepolia",
+    "request:local": "hardhat run scripts/request-weather.js --network localhost",
+    "request:sepolia": "hardhat run scripts/request-weather.js --network sepolia"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "dotenv": "^16.4.5",
+    "hardhat": "^2.22.18"
+  },
+  "dependencies": {
+    "@chainlink/contracts": "^1.3.0",
+    "@openzeppelin/contracts": "^4.9.6"
+  }
+}

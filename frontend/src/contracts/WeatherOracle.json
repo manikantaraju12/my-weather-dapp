@@ -1,0 +1,9 @@
+[
+  {
+    "inputs": [{ "internalType": "string", "name": "_city", "type": "string" }],
+    "name": "requestWeather",
+    "outputs": [{ "internalType": "bytes32", "name": "requestId", "type": "bytes32" }],
+    "stateMutability": "payable",
+    "type": "function"
+  }
+]
